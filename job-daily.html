@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>程序员岗位日报 · 一人小公司点子验证</title><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Helvetica Neue',sans-serif;color:#1a1a2e;background:#fafafa;line-height:1.7}
+.wrap{max-width:640px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;background:#ffffffee;backdrop-filter:blur(8px);border-bottom:1px solid #eee;z-index:9}
+nav .wrap{display:flex;gap:14px;padding:12px 20px;font-size:13px;overflow-x:auto;white-space:nowrap}
+nav a{color:#555;text-decoration:none}nav a.on{color:#4f46e5;font-weight:600}
+.hero{padding:64px 0 40px;text-align:center}
+.hero .emoji{font-size:44px}
+.hero h1{font-size:30px;margin:14px 0 10px;letter-spacing:.5px}
+.hero p{color:#666;font-size:15px}
+.sec{padding:28px 0}
+.sec h2{font-size:17px;margin-bottom:14px;color:#4f46e5}
+.pain li{list-style:none;padding:10px 14px;background:#fff;border:1px solid #eee;border-radius:10px;margin-bottom:8px;font-size:14px;color:#444}
+.steps{counter-reset:s}
+.step{position:relative;padding:14px 14px 14px 48px;background:#fff;border:1px solid #eee;border-radius:10px;margin-bottom:8px}
+.step::before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:14px;width:22px;height:22px;border-radius:50%;background:#4f46e5;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center}
+.step b{display:block;font-size:14px}.step span{font-size:13px;color:#777}
+.proof{background:linear-gradient(135deg,#eef2ff,#e0e7ff);border:1px solid #c7d2fe;border-radius:12px;padding:18px;font-size:14px;color:#3730a3}
+.cta{display:block;text-align:center;background:#4f46e5;color:#fff;text-decoration:none;padding:14px;border-radius:12px;font-size:16px;font-weight:600;margin:8px 0 40px}
+footer{padding:24px 0 40px;text-align:center;color:#aaa;font-size:12px}
+.grid{display:grid;gap:12px}
+.card{display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:18px;text-decoration:none;color:inherit}
+.card b{font-size:16px}.card p{font-size:13px;color:#777;margin-top:4px}
+.tag{display:inline-block;font-size:11px;background:#eef2ff;color:#4f46e5;border-radius:6px;padding:2px 8px;margin-left:8px;vertical-align:2px}
+</style></head><body>
+<nav><div class="wrap"><a href="index.html">总览</a><a href="price-radar.html">📡 价格雷达</a><a href="ai-shopping.html">🧠 决策站</a><a href="job-daily.html" class=on>💼 岗位日报</a></div></nav>
+<div class="wrap">
+<div class="hero"><div class="emoji">💼</div><h1>远程岗位，3 分钟看完</h1><p>聚合多个远程岗位源，每天 09:00 飞书直送，路上看完。</p></div>
+<div class="sec"><h2>你是不是也这样</h2><ul class="pain"><li>收藏的岗位链接，再也没点开第二次</li><li>刷遍招聘站，好岗位来来回回就那几个</li><li>想去远程，不知道现在的真实行情</li></ul></div>
+<div class="sec"><h2>怎么运作</h2><div class="steps"><div class="step"><b>加我微信</b><span>发一句「订阅」，把你加进日报名单，不注册、不装插件。</span></div><div class="step"><b>09:00 自动到点</b><span>多源抓取、去重、按地区和方向归类，直接推进你的飞书。</span></div><div class="step"><b>3 分钟筛完</b><span>合适的点进去投，没合适的关掉走人，不用一天刷十遍招聘站。</span></div></div></div>
+<div class="sec"><h2>真实数据</h2><div class="proof">岗位雷达已跑通：三源聚合，每日 09:00 定时送达飞书。我自己上班路上 3 分钟看完当天新岗位，剩下的第四源接进来，覆盖只会更全。</div></div>
+<div class="sec"><a class="cta" href="#c">微信联系我，明早开始收日报</a><p id="c" style="text-align:center;font-size:12px;color:#aaa">点子验证中 · 数据每周日更新 · 2026-12</p></div>
+</div>
+<footer>一人小公司 · 点子验证工厂 · 由 n8n + oMLX 驱动</footer>
+</body></html>
